@@ -7,7 +7,7 @@ Este repositorio contiene la resolución de la práctica de implementación de s
 
 En este vídeo se recogen todas las escenas que se han realizado en la práctica:
 
-**[https://www.youtube.com/watch?v=8EY72Zf59pk]**
+[![Ver Video](https://img.youtube.com/vi/8EY72Zf59pk/0.jpg)](https://www.youtube.com/watch?v=8EY72Zf59pk)
 
 ---
 
